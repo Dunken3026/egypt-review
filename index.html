@@ -17,9 +17,10 @@
   .note{background:rgba(212,194,138,.1);border:1px solid rgba(212,194,138,.35);border-radius:12px;
     padding:14px 16px;margin:16px 0;font-size:14px;line-height:1.7}
   .note b{color:var(--gold2)}
-  .player{border:2px solid rgba(212,194,138,.4);border-radius:14px;overflow:hidden;margin:16px 0;background:#000;
-    box-shadow:0 12px 40px rgba(0,0,0,.5)}
-  .player iframe{width:100%;height:520px;border:0;display:block;background:#0e1626}
+  .watch{display:block;text-align:center;text-decoration:none;margin:16px 0;padding:20px;border-radius:14px;
+    background:linear-gradient(135deg,#d4c28a,#b89b52);color:#221d0c;font-weight:800;font-size:19px;letter-spacing:2px;
+    box-shadow:0 10px 30px rgba(0,0,0,.45)}
+  .watch:hover{filter:brightness(1.08)}
   h2{font-size:16px;letter-spacing:2px;color:var(--gold);margin:26px 0 10px;border-left:3px solid var(--gold);padding-left:10px}
   .card{background:var(--card);border:1px solid rgba(212,194,138,.18);border-radius:14px;padding:14px 16px;margin:10px 0;
     display:flex;flex-wrap:wrap;align-items:center;gap:10px}
@@ -43,14 +44,11 @@
   </header>
 
   <div class="note">
-    Eva 你好 🙏 下面的視窗可以<b>直接瀏覽＋播放</b>所有影片（點檔名即播）。<br>
-    看完哪一段有想法，點那一段右邊的 <b>💬 回饋</b>，會開好一封信、你打字寄出，我就收到了。
+    Eva 你好 🙏 點下面大按鈕<b>打開影片資料夾</b>，裡面每個檔名對應下方各段（點檔名就會播放）。<br>
+    看完哪一段有想法，回到這頁點那一段的 <b>💬 回饋</b>，會開好一封信、你打字寄出，我就收到了。
   </div>
 
-  <!-- 內嵌 OneDrive 資料夾:可瀏覽+內建播放器 -->
-  <div class="player">
-    <iframe src="https://orangered-my.sharepoint.com/:f:/g/personal/dunken_ortech_com_tw1/IgDvKegvrpfJTbivNumPSJONASvxVEwM1MJSGMTqpTMvyYY?e=T9WPg1&action=embedview" allowfullscreen></iframe>
-  </div>
+  <a class="watch" href="https://orangered-my.sharepoint.com/:f:/g/personal/dunken_ortech_com_tw1/IgDvKegvrpfJTbivNumPSJONASvxVEwM1MJSGMTqpTMvyYY?e=T9WPg1" target="_blank" rel="noopener">📁 打開影片資料夾看片</a>
 
   <h2>⭐ 完整版</h2>
   <div class="card">
